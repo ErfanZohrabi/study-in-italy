@@ -1,0 +1,12 @@
+[
+  {"model": "app.university", "pk": 1, "fields": {"name": "Polytechnic University of the Marches", "city": "Ancona", "description": "Università Politecnica delle Marche", "logo": null}},
+  {"model": "app.university", "pk": 2, "fields": {"name": "University of Aosta Valley", "city": "Aosta", "description": "Università della Valle D'Aosta", "logo": null}},
+  {"model": "app.university", "pk": 3, "fields": {"name": "University of Bari", "city": "Bari", "description": "Università degli Studi di Bari", "logo": null}},
+  {"model": "app.university", "pk": 4, "fields": {"name": "Polytechnic University of Bari", "city": "Bari", "description": "Politecnico di Bari", "logo": null}},
+  {"model": "app.university", "pk": 5, "fields": {"name": "Libera Università Mediterranea", "city": "Bari", "description": "Libera Università Mediterranea Jean Monnet di Casamassima (LUM) — Università Lum", "logo": null}},
+  {"model": "app.university", "pk": 6, "fields": {"name": "University of Sannio", "city": "Benevento", "description": "Università del Sannio di Benevento", "logo": null}},
+  {"model": "app.university", "pk": 7, "fields": {"name": "Giustino Fortunato University", "city": "Benevento", "description": "Università degli Studi Giustino Fortunato", "logo": null}},
+  {"model": "app.university", "pk": 8, "fields": {"name": "University of Bergamo", "city": "Bergamo", "description": "Università degli Studi di Bergamo", "logo": null}},
+  {"model": "app.university", "pk": 9, "fields": {"name": "University of Bologna", "city": "Bologna", "description": "Alma Mater Studiorum - Università di Bologna", "logo": null}},
+  {"model": "app.university", "pk": 10, "fields": {"name": "Free University of Bozen-Bolzano", "city": "Bolzano", "description": "Libera Università di Bolzano/Freie Universität Bozen", "logo": null}}
+]
