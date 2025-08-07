@@ -1,0 +1,58 @@
+{% extends "base.html" %}
+{% load i18n %}
+
+{% block title %}{% trans "Scholarships in Italy" %} | {% trans "Study in Italy" %}{% endblock %}
+
+{% block content %}
+<div class="container py-5">
+    <h1 class="mb-4">{% trans "Scholarships in Italy" %}</h1>
+    
+    <div class="table-responsive">
+        <table class="table table-hover align-middle">
+            <thead class="table-light">
+                <tr>
+                    <th>{% trans "Scholarship" %}</th>
+                    <th>{% trans "Provider" %}</th>
+                    <th>{% trans "Type" %}</th>
+                    <th>{% trans "Amount" %}</th>
+                    <th>{% trans "Eligibility" %}</th>
+                    <th>{% trans "Deadline" %}</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for scholarship in scholarships %}
+                <tr>
+                    <td>{{ scholarship.name }}</td>
+                    <td>{{ scholarship.provider }}</td>
+                    <td>{{ scholarship.get_scholarship_type_display }}</td>
+                    <td>
+                        {% if scholarship.amount %}
+                            {{ scholarship.amount|floatformat:2 }} {% trans "EUR" %}
+                        {% else %}
+                            {% trans "Varies" %}
+                        {% endif %}
+                    </td>
+                    <td>{{ scholarship.eligibility|truncatewords:10 }}</td>
+                    <td>{% if scholarship.deadline %}{{ scholarship.deadline|date:"Y-m-d" }}{% else %}-{% endif %}</td>
+                </tr>
+                {% empty %}
+                <tr>
+                    <td colspan="6" class="text-center text-muted">
+                        {% trans "No scholarships available at the moment." %}
+                    </td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+    
+    <div class="alert alert-info mt-4">
+        <h5>{% trans "Important Notes" %}:</h5>
+        <ul class="mb-0">
+            <li>{% trans "Deadlines are subject to change. Please verify with the official scholarship provider." %}</li>
+            <li>{% trans "Some scholarships may have additional requirements not listed here." %}</li>
+            <li>{% trans "Contact the scholarship provider for the most up-to-date information." %}</li>
+        </ul>
+    </div>
+</div>
+{% endblock %}

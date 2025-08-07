@@ -1,0 +1,143 @@
+# Comprehensive Farsi translations for the Study in Italy website
+# All new strings with proper translations
+
+# Homepage translations
+msgid "Study in Italy - Home"
+msgstr "تحصیل در ایتالیا - خانه"
+
+msgid "Discover Your Future in Italy"
+msgstr "آینده خود را در ایتالیا کشف کنید"
+
+msgid "Embark on an unforgettable educational journey at Italy's most prestigious universities."
+msgstr "سفری فراموش‌نشدنی تحصیلی در معتبرترین دانشگاه‌های ایتالیا آغاز کنید."
+
+msgid "Explore Universities"
+msgstr "دانشگاه‌ها را کاوش کنید"
+
+msgid "View Scholarships"
+msgstr "مشاهده بورس‌های تحصیلی"
+
+msgid "Top Universities"
+msgstr "دانشگاه‌های برتر"
+
+msgid "Including some of the oldest in the world"
+msgstr "شامل برخی از قدیمی‌ترین دانشگاه‌های جهان"
+
+msgid "International Students"
+msgstr "دانشجویان بین‌المللی"
+
+msgid "From over 100 countries worldwide"
+msgstr "از بیش از ۱۰۰ کشور سراسر جهان"
+
+msgid "English Programs"
+msgstr "برنامه‌های انگلیسی"
+
+msgid "Available at all degree levels"
+msgstr "در تمام مقاطع تحصیلی موجود است"
+
+msgid "Explore Study Opportunities"
+msgstr "فرصت‌های تحصیلی را کاوش کنید"
+
+msgid "Why Choose Italy?"
+msgstr "چرا ایتالیا را انتخاب کنیم؟"
+
+msgid "World-Class Education"
+msgstr "آموزش سطح جهانی"
+
+msgid "Study at universities with centuries of academic excellence and innovative research programs."
+msgstr "در دانشگاه‌هایی با قرن‌ها تعالی آکادمیک و برنامه‌های تحقیقاتی نوآورانه تحصیل کنید."
+
+msgid "Affordable Tuition"
+msgstr "شهریه مقرون‌به‌صرفه"
+
+msgid "High-quality education at a fraction of the cost compared to other Western countries."
+msgstr "آموزش با کیفیت بالا با کسری از هزینه نسبت به سایر کشورهای غربی."
+
+msgid "Cultural Experience"
+msgstr "تجربه فرهنگی"
+
+msgid "Immerse yourself in Italy's rich history, art, and vibrant student life."
+msgstr "خود را در تاریخ غنی، هنر، و زندگی پر جنب و جوش دانشجویی ایتالیا غرق کنید."
+
+msgid "Ready to Start Your Journey?"
+msgstr "آماده شروع سفر خود هستید؟"
+
+msgid "Join thousands of international students who have chosen Italy for their education."
+msgstr "به هزاران دانشجوی بین‌المللی که ایتالیا را برای تحصیل خود انتخاب کرده‌اند، بپیوندید."
+
+msgid "Create Account"
+msgstr "ایجاد حساب کاربری"
+
+msgid "Sign In"
+msgstr "ورود"
+
+# Scholarships page translations
+msgid "Scholarships in Italy"
+msgstr "بورس‌های تحصیلی در ایتالیا"
+
+msgid "Scholarship"
+msgstr "بورس تحصیلی"
+
+msgid "Provider"
+msgstr "ارائه‌دهنده"
+
+msgid "Type"
+msgstr "نوع"
+
+msgid "Amount"
+msgstr "مقدار"
+
+msgid "Eligibility"
+msgstr "واجد شرایط بودن"
+
+msgid "Deadline"
+msgstr "مهلت زمانی"
+
+msgid "EUR"
+msgstr "یورو"
+
+msgid "Varies"
+msgstr "متغیر"
+
+msgid "No scholarships available at the moment."
+msgstr "در حال حاضر بورس تحصیلی موجود نیست."
+
+msgid "Important Notes"
+msgstr "نکات مهم"
+
+msgid "Deadlines are subject to change. Please verify with the official scholarship provider."
+msgstr "مهلت‌های زمانی قابل تغییر هستند. لطفاً با ارائه‌دهنده رسمی بورس تحصیلی تأیید کنید."
+
+msgid "Some scholarships may have additional requirements not listed here."
+msgstr "برخی بورس‌های تحصیلی ممکن است دارای شرایط اضافی باشند که در اینجا ذکر نشده است."
+
+msgid "Contact the scholarship provider for the most up-to-date information."
+msgstr "برای به‌روزترین اطلاعات با ارائه‌دهنده بورس تحصیلی تماس بگیرید."
+
+# Services page translations
+msgid "Our Services"
+msgstr "خدمات ما"
+
+msgid "Comprehensive support for your study abroad journey in Italy"
+msgstr "پشتیبانی جامع برای سفر تحصیل در خارج از کشور در ایتالیا"
+
+msgid "University Application"
+msgstr "درخواست دانشگاه"
+
+msgid "Personalized guidance for selecting the right university and program in Italy based on your academic background and career goals."
+msgstr "راهنمایی شخصی‌سازی شده برای انتخاب دانشگاه و برنامه مناسب در ایتالیا بر اساس پیشینه تحصیلی و اهداف شغلی شما."
+
+msgid "Program selection"
+msgstr "انتخاب برنامه"
+
+msgid "Document preparation"
+msgstr "آماده‌سازی اسناد"
+
+msgid "Application review"
+msgstr "بررسی درخواست"
+
+msgid "Deadline management"
+msgstr "مدیریت مهلت زمانی"
+
+msgid "Get Started"
+msgstr "شروع کنید"

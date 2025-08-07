@@ -1,0 +1,28 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block title %}Page Not Found | Study in Italy{% endblock %}
+
+{% block content %}
+<section class="container text-center py-5">
+    <img src="{% static 'images/404.svg' %}" alt="404 illustration" class="img-fluid mb-4" style="max-width:300px;">
+    <h1 class="display-4 fw-bold mb-3">Oops! Page not found</h1>
+    <p class="lead mb-4">
+        {% if exception %}
+            {{ exception }}
+        {% else %}
+            The page you are looking for doesn't exist or has been moved.
+        {% endif %}
+    </p>
+
+    <form action="/" method="get" class="d-flex justify-content-center mb-5" role="search">
+        <input type="search" name="q" class="form-control w-auto rounded-pill px-4 me-2" style="max-width:300px;" placeholder="Search..." aria-label="Search">
+        <button class="btn btn-primary rounded-pill px-4" type="submit">Search</button>
+    </form>
+
+    <p class="text-muted small mt-3">
+        If you followed a link and landed here, the resource may not exist or was removed.
+    </p>
+    
+    <a href="/" class="btn btn-outline-primary rounded-pill px-4 mt-3">Go back Home</a>
+</section>
+{% endblock %}

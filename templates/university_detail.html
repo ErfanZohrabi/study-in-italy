@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block title %}{{ university.name }} | Study in Italy{% endblock %}
+
+{% block content %}
+<div class="container py-5">
+    <h2 class="mb-3">{{ university.name }}</h2>
+    <p class="lead">City: {{ university.city }}</p>
+    <p>Status: {{ university.is_public|yesno:"Public,Private" }}</p>
+    {% if university.description %}
+    <p>{{ university.description }}</p>
+    {% else %}
+    <p class="text-muted">No description yet. Edit in the admin panel.</p>
+    {% endif %}
+
+    <a href="{% url 'universities_list' %}" class="btn btn-outline-primary rounded-pill mt-4">Back to list</a>
+</div>
+{% endblock %}

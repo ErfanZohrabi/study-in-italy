@@ -1,0 +1,191 @@
+{% extends "base.html" %}
+{% load static %}
+{% load i18n %}
+{% block title %}{% trans "Our Services" %} | Study in Italy{% endblock %}
+
+{% block content %}
+<div class="container py-5">
+    <div class="text-center mb-5">
+        <h1 class="display-4 fw-bold mb-3">{% trans "Our Services" %}</h1>
+        <p class="lead text-muted">{% trans "Comprehensive support for your study abroad journey in Italy" %}</p>
+    </div>
+
+    <div class="row g-4">
+        <!-- University Application Support -->
+        <div class="col-md-6 col-lg-4">
+            <div class="card h-100 border-0 shadow-sm">
+                <div class="card-body p-4">
+                    <div class="d-flex align-items-center mb-3">
+                        <div class="bg-primary bg-opacity-10 p-3 rounded-circle me-3">
+                            <i class="bi bi-building text-primary" style="font-size: 1.5rem;"></i>
+                        </div>
+                        <h3 class="h5 mb-0">{% trans "University Application" %}</h3>
+                    </div>
+                    <p class="text-muted mb-4">{% trans "Personalized guidance for selecting the right university and program in Italy based on your academic background and career goals." %}</p>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>{% trans "Program selection" %}</li>
+                        <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>{% trans "Document preparation" %}</li>
+                        <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>{% trans "Application review" %}</li>
+                        <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>{% trans "Deadline management" %}</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-outline-primary w-100 mt-auto">{% trans "Get Started" %}</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Visa & Immigration -->
+        <div class="col-md-6 col-lg-4">
+            <div class="card h-100 border-0 shadow-sm">
+                <div class="card-body p-4">
+                    <div class="d-flex align-items-center mb-3">
+                        <div class="bg-primary bg-opacity-10 p-3 rounded-circle me-3">
+                            <i class="bi bi-passport text-primary" style="font-size: 1.5rem;"></i>
+                        </div>
+                        <h3 class="h5 mb-0">Visa & Immigration</h3>
+                    </div>
+                    <p class="text-muted mb-4">Expert assistance with student visa applications, documentation, and immigration procedures for Italy.</p>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Visa application support</li>
+                        <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Document legalization</li>
+                        <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Insurance guidance</li>
+                        <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Pre-departure briefing</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-outline-primary w-100 mt-auto">Learn More</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Scholarship Assistance -->
+        <div class="col-md-6 col-lg-4">
+            <div class="card h-100 border-0 shadow-sm">
+                <div class="card-body p-4">
+                    <div class="d-flex align-items-center mb-3">
+                        <div class="bg-primary bg-opacity-10 p-3 rounded-circle me-3">
+                            <i class="bi bi-award text-primary" style="font-size: 1.5rem;"></i>
+                        </div>
+                        <h3 class="h5 mb-0">Scholarship Assistance</h3>
+                    </div>
+                    <p class="text-muted mb-4">Guidance in identifying and applying for scholarships and financial aid opportunities in Italian universities.</p>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Scholarship matching</li>
+                        <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Application strategy</li>
+                        <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Essay review</li>
+                        <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Interview preparation</li>
+                    </ul>
+                    <a href="{% url 'scholarships_list' %}" class="btn btn-outline-primary w-100 mt-auto">View Scholarships</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Accommodation Support -->
+        <div class="col-md-6 col-lg-4">
+            <div class="card h-100 border-0 shadow-sm">
+                <div class="card-body p-4">
+                    <div class="d-flex align-items-center mb-3">
+                        <div class="bg-primary bg-opacity-10 p-3 rounded-circle me-3">
+                            <i class="bi bi-house-door text-primary" style="font-size: 1.5rem;"></i>
+                        </div>
+                        <h3 class="h5 mb-0">Accommodation</h3>
+                    </div>
+                    <p class="text-muted mb-4">Assistance in finding safe and affordable housing options near your chosen university in Italy.</p>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>University housing</li>
+                        <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Private apartments</li>
+                        <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Roommate matching</li>
+                        <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Rental guidance</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-outline-primary w-100 mt-auto">Find Housing</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Language Courses -->
+        <div class="col-md-6 col-lg-4">
+            <div class="card h-100 border-0 shadow-sm">
+                <div class="card-body p-4">
+                    <div class="d-flex align-items-center mb-3">
+                        <div class="bg-primary bg-opacity-10 p-3 rounded-circle me-3">
+                            <i class="bi bi-translate text-primary" style="font-size: 1.5rem;"></i>
+                        </div>
+                        <h3 class="h5 mb-0">Language Training</h3>
+                    </div>
+                    <p class="text-muted mb-4">Italian language courses to help you meet university requirements and adapt to life in Italy.</p>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Beginner to advanced</li>
+                        <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>University prep courses</li>
+                        <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Exam preparation</li>
+                        <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Online/In-person options</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-outline-primary w-100 mt-auto">Explore Courses</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Post-Arrival Support -->
+        <div class="col-md-6 col-lg-4">
+            <div class="card h-100 border-0 shadow-sm">
+                <div class="card-body p-4">
+                    <div class="d-flex align-items-center mb-3">
+                        <div class="bg-primary bg-opacity-10 p-3 rounded-circle me-3">
+                            <i class="bi bi-people text-primary" style="font-size: 1.5rem;"></i>
+                        </div>
+                        <h3 class="h5 mb-0">Post-Arrival Support</h3>
+                    </div>
+                    <p class="text-muted mb-4">Essential services to help you settle in and thrive during your studies in Italy.</p>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Airport pickup</li>
+                        <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Bank account setup</li>
+                        <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Health insurance</li>
+                        <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>24/7 emergency support</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-outline-primary w-100 mt-auto">Get Support</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Contact Section -->
+    <div class="text-center mt-5 pt-5" id="contact">
+        <h2 class="h3 mb-4">Ready to start your Italian education journey?</h2>
+        <p class="lead mb-4">Contact us today for a free consultation</p>
+        <a href="mailto:admissions@studyinitaly.com" class="btn btn-primary btn-lg px-4 me-2">
+            <i class="bi bi-envelope me-2"></i>Email Us
+        </a>
+        <a href="tel:+390123456789" class="btn btn-outline-primary btn-lg px-4">
+            <i class="bi bi-telephone me-2"></i>+39 012 345 6789
+        </a>
+    </div>
+</div>
+{% endblock %}
+
+{% block extra_css %}
+<style>
+    .card {
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+        border-radius: 0.75rem;
+    }
+    .card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 0.5rem 1.5rem rgba(0, 0, 0, 0.1) !important;
+    }
+    .bg-primary {
+        background-color: #386641 !important;
+    }
+    .btn-primary {
+        background-color: #386641;
+        border-color: #386641;
+    }
+    .btn-primary:hover {
+        background-color: #2a4a31;
+        border-color: #2a4a31;
+    }
+    .btn-outline-primary {
+        color: #386641;
+        border-color: #386641;
+    }
+    .btn-outline-primary:hover {
+        background-color: #386641;
+        border-color: #386641;
+    }
+</style>
+{% endblock %}
