@@ -1,8 +1,10 @@
 from django.shortcuts import render, redirect, get_object_or_404
 from django.contrib.auth import login, authenticate
 from django.contrib.auth.decorators import login_required
+from django.contrib import messages
 from .forms import SignUpForm, LoginForm
 from .models import University, Scholarship
+from django.core.paginator import Paginator
 
 def index(request):
     return render(request, 'index.html')
@@ -54,6 +56,10 @@ def login_view(request):
             if user is not None:
                 login(request, user)
                 return redirect('dashboard')
+            else:
+                messages.error(request, 'Invalid username or password.')
+        else:
+            messages.error(request, 'Invalid username or password.')
     else:
         form = LoginForm()
     return render(request, 'login.html', {'form': form})
@@ -70,12 +76,18 @@ def visa_info(request):
 
 def scholarships_list(request):
     """Display a list of available scholarships."""
-    scholarships = Scholarship.objects.filter(is_active=True).order_by('name')
-    return render(request, 'scholarships.html', {'scholarships': scholarships})
+    scholarship_list = Scholarship.objects.filter(is_active=True).order_by('name')
+    paginator = Paginator(scholarship_list, 10)  # Show 10 scholarships per page.
+    page_number = request.GET.get('page')
+    page_obj = paginator.get_page(page_number)
+    return render(request, 'scholarships.html', {'page_obj': page_obj})
 
 def universities_list(request):
-    universities = University.objects.all()
-    return render(request, 'universities.html', {'universities': universities})
+    university_list = University.objects.all()
+    paginator = Paginator(university_list, 10)  # Show 10 universities per page.
+    page_number = request.GET.get('page')
+    page_obj = paginator.get_page(page_number)
+    return render(request, 'universities.html', {'page_obj': page_obj})
 
 def university_detail(request, slug):
     university = get_object_or_404(University, slug=slug)

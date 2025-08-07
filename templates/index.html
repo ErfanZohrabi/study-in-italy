@@ -45,6 +45,22 @@
         margin-bottom: 1.5rem;
         line-height: 1.2;
     }
+
+    .hero-image-animation {
+        animation: hero-image-float 4s ease-in-out infinite;
+    }
+
+    @keyframes hero-image-float {
+        0% {
+            transform: translateY(0);
+        }
+        50% {
+            transform: translateY(-10px);
+        }
+        100% {
+            transform: translateY(0);
+        }
+    }
     
     /* 3D Floating Elements */
     .floating-element {
@@ -62,6 +78,13 @@
     }
     
     /* Stats Section */
+    .stats-bg {
+        background-color: #f8f9fa;
+        background-image: linear-gradient(45deg, #f1f3f5 25%, transparent 25%, transparent 75%, #f1f3f5 75%, #f1f3f5), linear-gradient(45deg, #f1f3f5 25%, transparent 25%, transparent 75%, #f1f3f5 75%, #f1f3f5);
+        background-size: 20px 20px;
+        background-position: 0 0, 10px 10px;
+    }
+
     .stat-card {
         background: rgba(255, 255, 255, 0.9);
         border-radius: 20px;
@@ -121,7 +144,7 @@
             <div class="col-lg-6 d-none d-lg-block">
                 <div class="p-4">
                     <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80" 
-                         class="img-fluid rounded-4 shadow-lg" 
+                         class="img-fluid rounded-4 shadow-lg hero-image-animation"
                          alt="Students in Italy"
                          style="transform: perspective(1000px) rotateY(15deg); transition: transform 0.5s ease;">
                 </div>
@@ -131,9 +154,10 @@
 </div>
 
 <!-- Stats Section -->
-<div class="container my-5 py-4">
-    <div class="row g-4">
-        <div class="col-md-4">
+<div class="stats-bg py-5">
+    <div class="container">
+        <div class="row g-4">
+            <div class="col-md-4">
             <div class="stat-card">
                 <i class="bi bi-building-check" style="font-size: 2.5rem; color: #386641;"></i>
                 <div class="stat-number">90+</div>
